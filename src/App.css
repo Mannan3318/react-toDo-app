@@ -1,0 +1,182 @@
+.app {
+  width: 100%;
+  max-width: 650px;
+  background: #191c29;
+  border: 1px solid #2d3142;
+  border-radius: 24px;
+  padding: 35px;
+  box-shadow: 0 20px 60px #00000040;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #9299ae;
+  font-size: 14px;
+}
+
+.todo-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.todo-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px;
+  background: #10121c;
+  border: 1px solid #34384b;
+  border-radius: 10px;
+  color: white;
+  outline: none;
+  transition: 0.2s;
+}
+
+.todo-form input:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px #8b5cf620;
+}
+
+.todo-form button {
+  padding: 14px 20px;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.todo-form button:hover {
+  background: #7c3aed;
+}
+
+.todo-filter {
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  background: #10121c;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.todo-filter button {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  color: #9299ae;
+  border: none;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.todo-filter button:hover {
+  color: white;
+}
+
+.todo-filter button.active {
+  background: #8b5cf6;
+  color: white;
+}
+
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #222637;
+  border: 1px solid #303549;
+  padding: 16px;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.todo-item:hover {
+  border-color: #8b5cf6;
+}
+
+.todo-item input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  accent-color: #8b5cf6;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.todo-item span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #777e94;
+}
+
+.delete-btn {
+  background: #ef444415;
+  color: #f87171;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.empty-message {
+  text-align: center;
+  color: #777e94;
+  padding: 40px 10px;
+}
+
+.task-count {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #303549;
+  color: #9299ae;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 22px;
+    border-radius: 18px;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .todo-form {
+    flex-direction: column;
+  }
+
+  .todo-filter button {
+    font-size: 12px;
+  }
+
+  .todo-item {
+    padding: 12px;
+  }
+}
